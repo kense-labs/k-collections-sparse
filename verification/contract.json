@@ -1,0 +1,8 @@
+{
+  "scope": "O(1) 稀疏集合，以 sparse/dense 双数组维护成员双射，支持插入、末尾交换删除与常数时间成员判定。",
+  "domain": "插入并删除不同键后遍历整个键域 0..8 与非法键 -1/64，验证删除后残留稀疏索引不会产生误判。",
+  "mutant": [
+    "found = idx >= 0 && idx < s.len && s.dense[idx] == id;",
+    "found = idx >= 0 && idx < s.len;"
+  ]
+}
