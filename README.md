@@ -1,6 +1,6 @@
 # k-collections-sparse
 
-K0093 · 稀疏集合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0093 · 稀疏集合 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 O(1) 稀疏集合，以 sparse/dense 双数组维护成员双射，支持插入、末尾交换删除与常数时间成员判定。
 
@@ -11,7 +11,7 @@ O(1) 稀疏集合，以 sparse/dense 双数组维护成员双射，支持插入�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collections_sparse;`：
 
 ```sh
-k add kense-labs/k-collections-sparse --version "^0.1.0"
+k add kense-labs/k-collections-sparse --version "^0.1.1"
 k lock
 k audit
 ```
