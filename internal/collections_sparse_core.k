@@ -1,4 +1,4 @@
-namespace core;
+namespace collections_sparse_core;
 import std;
 
 fn bijection_holds(sparse: i64[64], dense: i64[64], n: i64) -> bool {

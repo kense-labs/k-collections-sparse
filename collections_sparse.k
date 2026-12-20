@@ -1,6 +1,6 @@
 namespace collections_sparse;
 import std;
-import .internal.core;
+import .internal.collections_sparse_core;
 
 struct SparseSet {
     len:    i64     = 0,
@@ -49,5 +49,5 @@ fn remove_id(s: SparseSet&, id: i64) -> i64 {
 }
 
 fn valid_bijection(s: SparseSet&) -> bool {
-    return core::bijection_holds(s.sparse, s.dense, s.len);
+    return collections_sparse_core::bijection_holds(s.sparse, s.dense, s.len);
 }
