@@ -2,6 +2,13 @@
 
 All notable changes to `k-collections-sparse` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `clear`, `is_empty`, `size`, `at`, `intersect`, and `union_into` operations to `collections_sparse`.
+- Marked hot-path functions `inline` for zero-overhead calls.
+- Extended E2E tests and verification model to cover the new APIs.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

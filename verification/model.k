@@ -21,4 +21,17 @@ fn main() {
             k += 1;
         }
     }
+    var a = collections_sparse::SparseSet { .. };
+    var b = collections_sparse::SparseSet { .. };
+    var inter = collections_sparse::SparseSet { .. };
+    var uni = collections_sparse::SparseSet { .. };
+    let _ = collections_sparse::insert_id(a, 1);
+    let _ = collections_sparse::insert_id(a, 2);
+    let _ = collections_sparse::insert_id(b, 2);
+    let _ = collections_sparse::insert_id(b, 3);
+    collections_sparse::intersect(a, b, inter);
+    collections_sparse::union_into(a, b, uni);
+    let ok_ops = collections_sparse::size(inter) == 1 && collections_sparse::at(inter, 0) == 2 && collections_sparse::size(uni) == 3 && collections_sparse::valid_bijection(uni);
+    collections_sparse::clear(uni);
+    law(k, true, ok_ops, collections_sparse::is_empty(uni));
 }

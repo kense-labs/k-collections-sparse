@@ -3,8 +3,17 @@
 建议导入名为 `collections_sparse`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-contains_id(input, options) -> Result
-sparse_diagnostic(error) -> Diagnostic
+contains_id(s: SparseSet&, id: i64, found: bool&) -> i64
+insert_id(s: SparseSet&, id: i64) -> i64
+remove_id(s: SparseSet&, id: i64) -> i64
+valid_bijection(s: SparseSet&) -> bool
+clear(s: SparseSet&)
+is_empty(s: SparseSet&) -> bool
+size(s: SparseSet&) -> i64
+at(s: SparseSet&, idx: i64) -> i64
+intersect(a: SparseSet&, b: SparseSet&, out: SparseSet&)
+union_into(a: SparseSet&, b: SparseSet&, out: SparseSet&)
+sparse_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |
