@@ -4,5 +4,12 @@
   "mutant": [
     "found = idx >= 0 && idx < s.len && s.dense[idx] == id;",
     "found = idx >= 0 && idx < s.len;"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 25,
+    "prefix": 24,
+    "previousFull": 24,
+    "previousSource": "d103ee3b278de3b801a1d3aecd77f44c546ac6bd",
+    "preservedRowsSha256": "4dbf6e30e08fc1f8196685f059a4cbb4f82f8ac4b1388387456fe273cc7ce40e"
+  }
 }
